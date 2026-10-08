@@ -1,6 +1,6 @@
 #pragma once
 
-class StackX
+class MyStack
 {
 private:
     int maxSize;
@@ -8,8 +8,8 @@ private:
     int top;
 
 public:
-    StackX();
-    ~StackX();
+    MyStack();
+    ~MyStack();
     void push(char j);
     char pop();
     char peek();
