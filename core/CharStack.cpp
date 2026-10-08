@@ -1,4 +1,4 @@
-#include "Stack.h"
+#include "CharStack.h"
 #include <stdexcept>
 
 CharStack::CharStack() : capacity(10), size(0), stackArray(new char[10]) // constructor
