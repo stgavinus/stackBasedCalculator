@@ -3,11 +3,9 @@
 #include <stdexcept>
 
 IntStack::IntStack(int capacity)
-    : data(nullptr), capacity(capacity), top(0)
+    : data(nullptr), capacity(capacity > 0 ? capacity : 10), top(0)
 {
-    if (capacity <= 0)
-        capacity = 10;
-    data = new double[capacity];
+    data = new double[this->capacity];
 }
 
 IntStack::~IntStack()
