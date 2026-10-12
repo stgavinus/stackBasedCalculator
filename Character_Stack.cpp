@@ -7,7 +7,7 @@ CharStack::CharStack(int capacity)
 {
     if (capacity <= 0)
         capacity = 10;
-    data = new std::string[capacity];
+    data = new char[capacity];
 }
 
 CharStack::~CharStack()
