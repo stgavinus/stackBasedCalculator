@@ -3,12 +3,10 @@
 #include <stdexcept>
 
 CharStack::CharStack(int capacity)
-    : data(nullptr), capacity(capacity), top(0)
+    : data(nullptr), capacity(capacity > 0 ? capacity : 10), top(0)
 {
-    if (capacity <= 0)
-        capacity = 10;
-    data = new char[capacity];
-}
+    data = new std::string[this->capacity];
+}```
 
 CharStack::~CharStack()
 {
