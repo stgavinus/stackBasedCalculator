@@ -17,7 +17,7 @@ void CharStack::changeCapacity(int newCapacity)
 {
     if (newCapacity < top)
     {
-        throw std::out_of_range("stack shrunk when growing");
+        throw std::out_of_range("new capacity smaller than current size");
     }
     if (newCapacity <= 0)
         newCapacity = 1;
