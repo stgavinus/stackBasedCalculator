@@ -1,4 +1,4 @@
-#include <cstddef>
+#pragma once
 
 class IntStack
 {
