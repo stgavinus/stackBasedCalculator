@@ -5,7 +5,7 @@
 class CharStack
 {
 private:
-    std::string* data;
+    char* data;
     int capacity;
     int top;
 
