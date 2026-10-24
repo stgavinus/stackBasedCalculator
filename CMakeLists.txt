@@ -9,7 +9,8 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_subdirectory(core)
 add_subdirectory(cli)
 
-# Enable these once the folders have a CMakeLists.txt:
-# enable_testing()
-# add_subdirectory(tests)
+enable_testing()
+add_subdirectory(tests)
+
+# Enable once the gui folder has a CMakeLists.txt:
 # add_subdirectory(gui)
