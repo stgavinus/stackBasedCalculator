@@ -1,5 +1,6 @@
 add_library(core
-    Stack.cpp
+    Character_Stack.cpp
+    Double_Stack.cpp
     infixToPostfix.cpp
     postfixEvaluator.cpp
 )
