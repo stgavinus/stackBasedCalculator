@@ -18,7 +18,6 @@ add_executable(converter_tests ConverterTests.cpp)
 target_link_libraries(converter_tests PRIVATE core doctest::doctest)
 add_test(NAME converter_tests COMMAND converter_tests)
 
-# Enable once postfixEvaluator.h / .cpp are implemented:
-# add_executable(evaluator_tests EvaluatorTests.cpp)
-# target_link_libraries(evaluator_tests PRIVATE core doctest::doctest)
-# add_test(NAME evaluator_tests COMMAND evaluator_tests)
+add_executable(evaluator_tests EvaluatorTests.cpp)
+target_link_libraries(evaluator_tests PRIVATE core doctest::doctest)
+add_test(NAME evaluator_tests COMMAND evaluator_tests)
