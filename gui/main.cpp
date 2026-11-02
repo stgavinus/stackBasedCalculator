@@ -184,7 +184,7 @@ private:
 
     void showResult(const std::string &text, bool isError)
     {
-        result_->SetLabel(text.empty() ? " " : wxString::FromUTF8(text));
+        result_->SetLabel(text.empty() ? wxString(" ") : wxString::FromUTF8(text));
         result_->SetForegroundColour(isError ? kErrorText : kText);
         result_->Refresh();
     }
