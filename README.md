@@ -57,17 +57,14 @@ Type an expression in the box and press Enter, or use the on-screen keys. `C` cl
 
 Tests use [doctest](https://github.com/doctest/doctest) (MIT license), fetched by CMake.
 
+Additionally, as requested by the assignment, we have four valid tests and four unvalid tests. Both Gavin and Liam ran the tests and confirmed that they worked as expected.
+
 ## Project layout
 
     core/   stacks, infix-to-postfix converter, postfix evaluator (library)
     cli/    command-line program
     gui/    graphical program (wxWidgets)
     tests/  unit tests
-
-## How it works
-
-1. Operators go on a `CharacterStack`; output is a postfix string.
-2. The evaluator pushes numbers on a `DoubleStack` and applies each operator to the top two.
 
 ## Team
 
